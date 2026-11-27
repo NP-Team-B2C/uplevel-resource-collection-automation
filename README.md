@@ -8,7 +8,7 @@ A Node.js browser-automation script that bulk-creates **resource collections** o
 
 Every collection's link and outcome is saved to a status file, so a run that stops partway can be continued with the same command.
 
-Companion to [uplevel-mcq-automation](https://github.com/srushith/uplevel-mcq-automation): create MCQs with that tool, then group them into collections with this one.
+Companion to [uplevel-mcq-automation](https://github.com/NP-Team-B2C/uplevel-mcq-automation): create MCQs with that tool, then group them into collections with this one.
 
 ---
 
@@ -68,7 +68,7 @@ Because it uses your own Chrome session, it relies on you already being signed i
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/uplevel-resource-collection-automation.git
+git clone https://github.com/NP-Team-B2C/uplevel-resource-collection-automation.git
 cd uplevel-resource-collection-automation
 npm install
 ```
