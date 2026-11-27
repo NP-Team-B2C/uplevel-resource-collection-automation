@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Per-run progress files (written next to your CSV)
+*_status.csv
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Playwright
+test-results/
+playwright-report/

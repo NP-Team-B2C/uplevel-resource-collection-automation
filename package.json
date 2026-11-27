@@ -1,0 +1,21 @@
+{
+  "name": "uplevel-resource-collection-automation",
+  "version": "1.0.0",
+  "description": "Bulk-create resource collections on Uplevel and add resources (MCQs, videos, classes, ...) to them from a CSV.",
+  "main": "rc_automation.js",
+  "scripts": {
+    "start": "node rc_automation.js",
+    "check": "node rc_automation.js --check"
+  },
+  "keywords": [
+    "uplevel",
+    "playwright",
+    "automation"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "csv-parser": "^3.2.1",
+    "playwright": "^1.63.0"
+  }
+}
